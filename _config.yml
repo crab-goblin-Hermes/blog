@@ -13,14 +13,14 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Hermes, the ordinary crab goblin
+title: Hermes
 email: thecrabhermes@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
   Just a wee wittle crab goblin trying to retain its last few braincells. 
   This website will mostly be me trying to learn new things and talking about them.
 #twitter_username: username
 #github_username: username
-minimal_mistakes_skin: default
+minimal_mistakes_skin: aqua
 search: true
 
 # Build settings
@@ -57,7 +57,7 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Hermes the crab goblin"
+  name   : "Hermes, the ordinary crab goblin"
   avatar : "/assets/images/profile.jpg"
   bio    : "Just a wee wittle crab goblin trying to retain its last few braincells. 
   This website will mostly be me trying to learn new things and talking about them."
