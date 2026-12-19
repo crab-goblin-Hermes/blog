@@ -20,7 +20,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   This website will mostly be me trying to learn new things and talking about them.
 #twitter_username: username
 #github_username: username
-minimal_mistakes_skin: aqua
+minimal_mistakes_skin: contrast
 search: true
 
 # Build settings
@@ -60,7 +60,7 @@ author:
   name   : "Hermes, the ordinary crab goblin"
   avatar : "/assets/images/profile.jpg"
   bio    : "Just a wee wittle crab goblin trying to retain its last few braincells. 
-  This website will mostly be me trying to learn new things and talking about them."
+  This website will mostly be me doing new things and trying to post about them."
   links:
     #- label: "Website"
     #  icon: "fas fa-fw fa-link"
