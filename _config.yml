@@ -58,7 +58,7 @@ plugins:
 
 author:
   name   : "Hermes the crab goblin"
-  avatar : "/assets/images/bio-photo.jpg"
+  avatar : "/assets/images/profile.jpg"
   bio    : "Just a wee wittle crab goblin trying to retain its last few braincells. 
   This website will mostly be me trying to learn new things and talking about them."
   links:
@@ -75,8 +75,8 @@ author:
       #icon: "fab fa-fw fa-instagram"
       #url: "https://instagram.com/"
 
-footer:
-  links:
+#footer:
+  #links:
     #- label: "Twitter"
     #  icon: "fab fa-fw fa-twitter-square"
     #  url: "https://twitter.com/"
