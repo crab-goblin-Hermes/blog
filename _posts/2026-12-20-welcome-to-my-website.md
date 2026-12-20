@@ -1,6 +1,6 @@
 ---
 title: "Welcome to my website!"
-date: 2026-12-20T15:34:30-04:00
+date: 2026-12-20
 categories:
   - blog
 tags:
