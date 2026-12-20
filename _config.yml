@@ -20,7 +20,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   This website will mostly be me trying to learn new things and talking about them.
 #twitter_username: username
 #github_username: username
-minimal_mistakes_skin: "dirt" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
+minimal_mistakes_skin: "sunrise" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 
 search: true
 
@@ -79,8 +79,14 @@ author:
       #icon: "fab fa-fw fa-instagram"
       #url: "https://instagram.com/"
 
-#footer:
-  #links:
+footer:
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/crab-goblin-Hermes"
+    - label: "Tumblr"
+      icon: "fab fa-fw fa-tumblr"
+      url: "https://www.tumblr.com/blog/crabgoblinhermes"
     #- label: "Twitter"
     #  icon: "fab fa-fw fa-twitter-square"
     #  url: "https://twitter.com/"
