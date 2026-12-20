@@ -14,7 +14,7 @@ beginning of that.
 
 As the years pass by, I feel myself getting stupider. With increasing automation
 and AI resources for everything, and every goddang tech company trying to make me delegate 
-my thinking abilies away to AI agents, I want to stop, take a deep breath and scream about
+my thinking abilities away to AI agents, I want to stop, take a deep breath and scream about
 labours of love. This is a labour of love. The one rule I am setting for myself here is not
 using AI for creation. Even if it is through gritted teeth, I will learn to build this website,
 brick by brick. 
