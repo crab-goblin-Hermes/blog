@@ -63,10 +63,9 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Hermes, the ordinary crab goblin"
+  name   : "Hermes"
   avatar : "/assets/images/profile.jpg"
-  bio    : "Just a wee wittle crab goblin trying to retain its last few braincells. 
-  This website will mostly be me doing new things and trying to post about them."
+  bio    : "An ordinary crab goblin"
   links:
     #- label: "Website"
     #  icon: "fas fa-fw fa-link"
